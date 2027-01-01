@@ -82,7 +82,7 @@ I am an AI systems architect and cybersecurity engineer. I direct prompt-enginee
 </tr>
 <tr>
 <td width="50%"><a href="https://multi-agent-daily.vercel.app"><img src="assets/card-multiagent.svg" alt="Multiagent-OS" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/a-nayem/Mind-Forge"><img src="assets/card-quizzen.svg" alt="Quizzen" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/a-nayem/Quizen"><img src="assets/card-quizzen.svg" alt="Quizzen" width="100%" /></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://oblivion-nu.vercel.app/login"><img src="assets/card-oblivion.svg" alt="Oblivion" width="100%" /></a></td>
@@ -91,7 +91,7 @@ I am an AI systems architect and cybersecurity engineer. I direct prompt-enginee
 </table>
 </div>
 
-**Repos:** [trisien_web-ui](https://github.com/a-nayem/trisien_web-ui) / [llm-lab](https://github.com/a-nayem/llm-lab) / [ml-lab](https://github.com/a-nayem/ml-lab) / [python-core](https://github.com/a-nayem/python-core) / [multi-agent-daily](https://github.com/a-nayem/multi-agent-daily) / [Mind-Forge](https://github.com/a-nayem/Mind-Forge)
+**Repos:** [trisien_web-ui](https://github.com/a-nayem/trisien_web-ui) / [llm-lab](https://github.com/a-nayem/llm-lab) / [ml-lab](https://github.com/a-nayem/ml-lab) / [python-core](https://github.com/a-nayem/python-core) / [multi-agent-daily](https://github.com/a-nayem/multi-agent-daily) / [Quizen](https://github.com/a-nayem/Quizen)
 
 **NFC experiences:** [Story of Safety](https://elusive-story-of-safety.vercel.app) / [Air Muse](https://sketch-the-air.vercel.app) / [Mood Dice](https://mood-dice-rouge.vercel.app)
 
