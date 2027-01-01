@@ -71,7 +71,7 @@ I am an AI systems architect and cybersecurity engineer. I direct prompt-enginee
 </div>
 
 <details>
-<summary><strong>More projects</strong> - Web UI, LLM Lab, Multiagent-OS, Quizzen, Oblivion and NFC cards</summary>
+<summary><strong>More projects</strong> - Web UI, LLM Lab, Multiagent-OS, Quizen, Oblivion and NFC cards</summary>
 <br>
 
 <div align="center">
@@ -82,7 +82,7 @@ I am an AI systems architect and cybersecurity engineer. I direct prompt-enginee
 </tr>
 <tr>
 <td width="50%"><a href="https://multi-agent-daily.vercel.app"><img src="assets/card-multiagent.svg" alt="Multiagent-OS" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/a-nayem/Quizen"><img src="assets/card-quizzen.svg" alt="Quizzen" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/a-nayem/Quizen"><img src="assets/card-quizzen.svg" alt="Quizen" width="100%" /></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://oblivion-nu.vercel.app/login"><img src="assets/card-oblivion.svg" alt="Oblivion" width="100%" /></a></td>
